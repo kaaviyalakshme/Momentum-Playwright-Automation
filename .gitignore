@@ -5,3 +5,5 @@ playwright-report/
 auth/.auth/
 # The saved login (works like a password)
 auth/*.json
+# Files from a VS Code extension, not part of the project
+.github/modernize/

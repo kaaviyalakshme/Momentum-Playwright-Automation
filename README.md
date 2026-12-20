@@ -10,7 +10,7 @@ Automated UI tests for **https://momentumdemo.inaivia.com**, written in **Playwr
 ## 1. Folder structure
 
 ```
-momentum_Automation/
+Momentum Automation/
 ├── playwright.config.ts   Settings: site address, timeouts, the order the folders run in
 ├── package.json           npm scripts (shortcuts to run the tests)
 ├── tests/                 The test cases: only steps and checks, no locators
@@ -94,7 +94,7 @@ To change **what** is typed, edit `test-data`. To fix a **locator**, edit `pages
 | Slowly (1 second between steps) | `npm run test:slow` |
 | Open the last report | `npm run report` |
 
-Commands are typed in the terminal (PowerShell) inside the `momentum_Automation` folder.
+Commands are typed in the terminal (PowerShell) inside the `Momentum Automation` folder.
 
 ---
 
