@@ -3,7 +3,7 @@
  * File   : task.spec.ts
  *          Positive test cases.
  *          The normal flows that should work.
- * Tests  : TC_026  (1 test)
+ * Tests  : TC_033  (1 test)
  * Pages  : pages/Tasks/TaskPage.ts
  * Data   : test-data/Tasks/taskData.ts
  * Login  : Starts already logged in (see tests/auth.setup.ts).
@@ -24,7 +24,7 @@ test.beforeEach(async ({ page }) => {
 
 // ---------- ADD TASK ----------
 
-test('TC_026 - Verify track time button is disabled when task status is To Do', { tag: '@regression' }, async ({ page }) => {
+test('TC_033 - Verify track time button is disabled when task status is To Do', { tag: '@regression' }, async ({ page }) => {
   const taskPage = new TaskPage(page);
 
   // 1. Find the latest project we created

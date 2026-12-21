@@ -3,7 +3,7 @@
  * File   : portfolio.spec.ts
  *          Positive test cases.
  *          The normal flows that should work.
- * Tests  : TC_052  (1 test)
+ * Tests  : TC_026  (1 test)
  * Pages  : pages/Portfolio/PortfolioPage.ts, pages/Tasks/TaskPage.ts
  * Data   : test-data/Portfolio/portfolioData.ts
  * Login  : Starts already logged in (see tests/auth.setup.ts).
@@ -25,7 +25,7 @@ test.beforeEach(async ({ page }) => {
 
 // ---------- CREATE PROGRAM ----------
 
-test('TC_052 - Create a program and check its projects in the registry', async ({ page }) => {
+test('TC_026 - Create a program and check its projects in the registry', async ({ page }) => {
   const taskPage = new TaskPage(page);
   const portfolioPage = new PortfolioPage(page);
 

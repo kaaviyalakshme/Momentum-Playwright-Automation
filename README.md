@@ -62,9 +62,9 @@ To change **what** is typed, edit `test-data`. To fix a **locator**, edit `pages
 | 1 | `Login` | Login | TC_001 – TC_005 | `login.spec.ts`, `loginBug.spec.ts`, `loginNegative.spec.ts` |
 | 2 | `Dashboard` | Dashboard | TC_006 – TC_008 | `dashboardBug.spec.ts` |
 | 3 | `Project` | Projects | TC_009 – TC_025 | `guidedSetup.spec.ts`, `project.spec.ts`, `projectBug.spec.ts`, `projectNegative.spec.ts` |
-| 4 | `Tasks` | Tasks | TC_026 – TC_051 | `task.spec.ts`, `taskBug.spec.ts` |
-| 5 | `Portfolio` | Portfolio | TC_052 – TC_052 | `portfolio.spec.ts` |
-| 6 | `Goals` | Goals | TC_053 – TC_058 | `goal.spec.ts`, `goalBug.spec.ts` |
+| 4 | `Portfolio` | Portfolio | TC_026 – TC_026 | `portfolio.spec.ts` |
+| 5 | `Goals` | Goals | TC_027 – TC_032 | `goal.spec.ts`, `goalBug.spec.ts` |
+| 6 | `Tasks` | Tasks | TC_033 – TC_058 | `task.spec.ts`, `taskBug.spec.ts` |
 | 7 | `PlanGantt` | Plan & Gantt | TC_059 – TC_060 | `plan.spec.ts`, `planBug.spec.ts` |
 | 8 | `Docs` | Docs | TC_061 – TC_061 | `docs.spec.ts` |
 | 9 | `Whiteboards` | Whiteboards | TC_062 – TC_062 | `whiteboard.spec.ts` |
@@ -165,39 +165,39 @@ Commands are typed in the terminal (PowerShell) inside the `Momentum Automation`
 | TC_023 | Projects | `Project/projectBug.spec.ts` | Bug | Bug-143 | Backlog Health does not count unestimated tasks as ready |
 | TC_024 | Projects | `Project/projectBug.spec.ts` | Bug | Bug-146 | Estimated Target Launch is not before the start date |
 | TC_025 | Projects | `Project/projectBug.spec.ts` | Bug | Bug-268 | Member sees only assigned projects in the Projects list |
-| TC_026 | Tasks | `Tasks/task.spec.ts` | Positive @regression | Bug-022 (note only) | Verify track time button is disabled when task status is To Do |
-| TC_027 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-008 | Recent task counts are correct for the selected project |
-| TC_028 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-009 | Docs and Bookmarks open when clicked |
-| TC_029 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-012 | Clicking a folder opens that folder |
-| TC_030 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-181 | Auto Refresh updates the refreshed time |
-| TC_031 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-183 | Add card adds a card, not a task |
-| TC_032 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-185 | Add Doc opens a form to add a doc |
-| TC_033 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-186 | Add Bookmark opens a form to add a bookmark |
-| TC_034 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-187 | Add new Folder opens a form to add a folder |
-| TC_035 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-188 | Choosing a project updates Recent, Docs, Bookmarks and Folders |
-| TC_036 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-190 | Sprint groups from different projects can be told apart |
-| TC_037 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-195 | Add Task keeps the project chosen at the top |
-| TC_038 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-201 | Closing the Create Task form clears what was typed |
-| TC_039 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-020 | A new subtask is shown right after adding it |
-| TC_040 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-023 | The timer starts by itself when the status is In Progress |
-| TC_041 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-024 | The timer stops when the status is In Review |
-| TC_042 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-025 | The timer stops when the status is Blocked |
-| TC_043 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-026 | The timer stops when the status is Done |
-| TC_044 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-027 | Short timer runs are not rounded up to 1 minute each |
-| TC_045 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-214 | Back from a task created from a template goes to Templates |
-| TC_046 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-227 | Back while editing a task returns to the task |
-| TC_047 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-266 | Member cannot assign tasks or change task dates |
-| TC_048 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-267 | Member cannot change the status of a task assigned to someone else |
-| TC_049 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-236 | Board can be grouped by Priority |
-| TC_050 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-237 | Expanded subtasks are shown under their parent task on the Board |
-| TC_051 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-255 | Clicking "Overdue" shows the overdue tasks |
-| TC_052 | Portfolio | `Portfolio/portfolio.spec.ts` | Positive |  | Create a program and check its projects in the registry |
-| TC_053 | Goals | `Goals/goal.spec.ts` | Positive |  | Create a new objective with all the fields |
-| TC_054 | Goals | `Goals/goalBug.spec.ts` | Bug | Bug-295 | Cycle filter shows only the objectives of that cycle |
-| TC_055 | Goals | `Goals/goalBug.spec.ts` | Bug | Bug-299 | Summary cards match the objectives of the chosen status chip |
-| TC_056 | Goals | `Goals/goalBug.spec.ts` | Bug | Bug-300 | A key result at 0 of its target cannot be marked completed |
-| TC_057 | Goals | `Goals/goalBug.spec.ts` | Bug | Bug-305 | Health card "at risk" count matches the At Risk filter |
-| TC_058 | Goals | `Goals/goalBug.spec.ts` | Bug | Bug-307 | Rollup progress is based on the key result values |
+| TC_026 | Portfolio | `Portfolio/portfolio.spec.ts` | Positive |  | Create a program and check its projects in the registry |
+| TC_027 | Goals | `Goals/goal.spec.ts` | Positive |  | Create a new objective with all the fields |
+| TC_028 | Goals | `Goals/goalBug.spec.ts` | Bug | Bug-295 | Cycle filter shows only the objectives of that cycle |
+| TC_029 | Goals | `Goals/goalBug.spec.ts` | Bug | Bug-299 | Summary cards match the objectives of the chosen status chip |
+| TC_030 | Goals | `Goals/goalBug.spec.ts` | Bug | Bug-300 | A key result at 0 of its target cannot be marked completed |
+| TC_031 | Goals | `Goals/goalBug.spec.ts` | Bug | Bug-305 | Health card "at risk" count matches the At Risk filter |
+| TC_032 | Goals | `Goals/goalBug.spec.ts` | Bug | Bug-307 | Rollup progress is based on the key result values |
+| TC_033 | Tasks | `Tasks/task.spec.ts` | Positive @regression | Bug-022 (note only) | Verify track time button is disabled when task status is To Do |
+| TC_034 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-008 | Recent task counts are correct for the selected project |
+| TC_035 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-009 | Docs and Bookmarks open when clicked |
+| TC_036 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-012 | Clicking a folder opens that folder |
+| TC_037 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-181 | Auto Refresh updates the refreshed time |
+| TC_038 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-183 | Add card adds a card, not a task |
+| TC_039 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-185 | Add Doc opens a form to add a doc |
+| TC_040 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-186 | Add Bookmark opens a form to add a bookmark |
+| TC_041 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-187 | Add new Folder opens a form to add a folder |
+| TC_042 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-188 | Choosing a project updates Recent, Docs, Bookmarks and Folders |
+| TC_043 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-190 | Sprint groups from different projects can be told apart |
+| TC_044 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-195 | Add Task keeps the project chosen at the top |
+| TC_045 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-201 | Closing the Create Task form clears what was typed |
+| TC_046 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-020 | A new subtask is shown right after adding it |
+| TC_047 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-023 | The timer starts by itself when the status is In Progress |
+| TC_048 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-024 | The timer stops when the status is In Review |
+| TC_049 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-025 | The timer stops when the status is Blocked |
+| TC_050 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-026 | The timer stops when the status is Done |
+| TC_051 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-027 | Short timer runs are not rounded up to 1 minute each |
+| TC_052 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-214 | Back from a task created from a template goes to Templates |
+| TC_053 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-227 | Back while editing a task returns to the task |
+| TC_054 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-266 | Member cannot assign tasks or change task dates |
+| TC_055 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-267 | Member cannot change the status of a task assigned to someone else |
+| TC_056 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-236 | Board can be grouped by Priority |
+| TC_057 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-237 | Expanded subtasks are shown under their parent task on the Board |
+| TC_058 | Tasks | `Tasks/taskBug.spec.ts` | Bug | Bug-255 | Clicking "Overdue" shows the overdue tasks |
 | TC_059 | Plan & Gantt | `PlanGantt/plan.spec.ts` | Positive |  | Add a new phase to the project |
 | TC_060 | Plan & Gantt | `PlanGantt/planBug.spec.ts` | Bug | Bug-322 | A task with no dates is not marked as critical path (CPM) |
 | TC_061 | Docs | `Docs/docs.spec.ts` | Positive |  | Create a new interactive doc |

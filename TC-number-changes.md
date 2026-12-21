@@ -1,6 +1,6 @@
 # TC number changes (20 Dec 2026)
 
-The test cases were renumbered module by module, in run order (Login first).
+The test cases were renumbered module by module, in the order of the app menu (Login first).
 
 | Old ID | New ID | Module | Test case |
 |---|---|---|---|
@@ -29,39 +29,39 @@ The test cases were renumbered module by module, in run order (Login first).
 | TC_040 | **TC_023** | Projects | Backlog Health does not count unestimated tasks as ready |
 | TC_041 | **TC_024** | Projects | Estimated Target Launch is not before the start date |
 | TC_042 | **TC_025** | Projects | Member sees only assigned projects in the Projects list |
-| TC_011 | **TC_026** | Tasks | Verify track time button is disabled when task status is To Do |
-| TC_043 | **TC_027** | Tasks | Recent task counts are correct for the selected project |
-| TC_044 | **TC_028** | Tasks | Docs and Bookmarks open when clicked |
-| TC_045 | **TC_029** | Tasks | Clicking a folder opens that folder |
-| TC_046 | **TC_030** | Tasks | Auto Refresh updates the refreshed time |
-| TC_047 | **TC_031** | Tasks | Add card adds a card, not a task |
-| TC_048 | **TC_032** | Tasks | Add Doc opens a form to add a doc |
-| TC_049 | **TC_033** | Tasks | Add Bookmark opens a form to add a bookmark |
-| TC_050 | **TC_034** | Tasks | Add new Folder opens a form to add a folder |
-| TC_051 | **TC_035** | Tasks | Choosing a project updates Recent, Docs, Bookmarks and Folders |
-| TC_052 | **TC_036** | Tasks | Sprint groups from different projects can be told apart |
-| TC_053 | **TC_037** | Tasks | Add Task keeps the project chosen at the top |
-| TC_054 | **TC_038** | Tasks | Closing the Create Task form clears what was typed |
-| TC_055 | **TC_039** | Tasks | A new subtask is shown right after adding it |
-| TC_056 | **TC_040** | Tasks | The timer starts by itself when the status is In Progress |
-| TC_057 | **TC_041** | Tasks | The timer stops when the status is In Review |
-| TC_058 | **TC_042** | Tasks | The timer stops when the status is Blocked |
-| TC_059 | **TC_043** | Tasks | The timer stops when the status is Done |
-| TC_060 | **TC_044** | Tasks | Short timer runs are not rounded up to 1 minute each |
-| TC_061 | **TC_045** | Tasks | Back from a task created from a template goes to Templates |
-| TC_062 | **TC_046** | Tasks | Back while editing a task returns to the task |
-| TC_063 | **TC_047** | Tasks | Member cannot assign tasks or change task dates |
-| TC_064 | **TC_048** | Tasks | Member cannot change the status of a task assigned to someone else |
-| TC_066 | **TC_049** | Tasks | Board can be grouped by Priority |
-| TC_067 | **TC_050** | Tasks | Expanded subtasks are shown under their parent task on the Board |
-| TC_069 | **TC_051** | Tasks | Clicking "Overdue" shows the overdue tasks |
-| TC_012 | **TC_052** | Portfolio | Create a program and check its projects in the registry |
-| TC_013 | **TC_053** | Goals | Create a new objective with all the fields |
-| TC_070 | **TC_054** | Goals | Cycle filter shows only the objectives of that cycle |
-| TC_071 | **TC_055** | Goals | Summary cards match the objectives of the chosen status chip |
-| TC_072 | **TC_056** | Goals | A key result at 0 of its target cannot be marked completed |
-| TC_073 | **TC_057** | Goals | Health card "at risk" count matches the At Risk filter |
-| TC_074 | **TC_058** | Goals | Rollup progress is based on the key result values |
+| TC_012 | **TC_026** | Portfolio | Create a program and check its projects in the registry |
+| TC_013 | **TC_027** | Goals | Create a new objective with all the fields |
+| TC_070 | **TC_028** | Goals | Cycle filter shows only the objectives of that cycle |
+| TC_071 | **TC_029** | Goals | Summary cards match the objectives of the chosen status chip |
+| TC_072 | **TC_030** | Goals | A key result at 0 of its target cannot be marked completed |
+| TC_073 | **TC_031** | Goals | Health card "at risk" count matches the At Risk filter |
+| TC_074 | **TC_032** | Goals | Rollup progress is based on the key result values |
+| TC_011 | **TC_033** | Tasks | Verify track time button is disabled when task status is To Do |
+| TC_043 | **TC_034** | Tasks | Recent task counts are correct for the selected project |
+| TC_044 | **TC_035** | Tasks | Docs and Bookmarks open when clicked |
+| TC_045 | **TC_036** | Tasks | Clicking a folder opens that folder |
+| TC_046 | **TC_037** | Tasks | Auto Refresh updates the refreshed time |
+| TC_047 | **TC_038** | Tasks | Add card adds a card, not a task |
+| TC_048 | **TC_039** | Tasks | Add Doc opens a form to add a doc |
+| TC_049 | **TC_040** | Tasks | Add Bookmark opens a form to add a bookmark |
+| TC_050 | **TC_041** | Tasks | Add new Folder opens a form to add a folder |
+| TC_051 | **TC_042** | Tasks | Choosing a project updates Recent, Docs, Bookmarks and Folders |
+| TC_052 | **TC_043** | Tasks | Sprint groups from different projects can be told apart |
+| TC_053 | **TC_044** | Tasks | Add Task keeps the project chosen at the top |
+| TC_054 | **TC_045** | Tasks | Closing the Create Task form clears what was typed |
+| TC_055 | **TC_046** | Tasks | A new subtask is shown right after adding it |
+| TC_056 | **TC_047** | Tasks | The timer starts by itself when the status is In Progress |
+| TC_057 | **TC_048** | Tasks | The timer stops when the status is In Review |
+| TC_058 | **TC_049** | Tasks | The timer stops when the status is Blocked |
+| TC_059 | **TC_050** | Tasks | The timer stops when the status is Done |
+| TC_060 | **TC_051** | Tasks | Short timer runs are not rounded up to 1 minute each |
+| TC_061 | **TC_052** | Tasks | Back from a task created from a template goes to Templates |
+| TC_062 | **TC_053** | Tasks | Back while editing a task returns to the task |
+| TC_063 | **TC_054** | Tasks | Member cannot assign tasks or change task dates |
+| TC_064 | **TC_055** | Tasks | Member cannot change the status of a task assigned to someone else |
+| TC_066 | **TC_056** | Tasks | Board can be grouped by Priority |
+| TC_067 | **TC_057** | Tasks | Expanded subtasks are shown under their parent task on the Board |
+| TC_069 | **TC_058** | Tasks | Clicking "Overdue" shows the overdue tasks |
 | TC_014 | **TC_059** | Plan & Gantt | Add a new phase to the project |
 | TC_075 | **TC_060** | Plan & Gantt | A task with no dates is not marked as critical path (CPM) |
 | TC_015 | **TC_061** | Docs | Create a new interactive doc |

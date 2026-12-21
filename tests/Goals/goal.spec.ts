@@ -3,7 +3,7 @@
  * File   : goal.spec.ts
  *          Positive test cases.
  *          The normal flows that should work.
- * Tests  : TC_053  (1 test)
+ * Tests  : TC_027  (1 test)
  * Pages  : pages/Goals/GoalPage.ts, pages/Tasks/TaskPage.ts
  * Data   : test-data/Goals/goalData.ts
  * Login  : Starts already logged in (see tests/auth.setup.ts).
@@ -25,7 +25,7 @@ test.beforeEach(async ({ page }) => {
 
 // ---------- CREATE OBJECTIVE ----------
 
-test('TC_053 - Create a new objective with all the fields', async ({ page }) => {
+test('TC_027 - Create a new objective with all the fields', async ({ page }) => {
   const taskPage = new TaskPage(page);
   const goalPage = new GoalPage(page);
 

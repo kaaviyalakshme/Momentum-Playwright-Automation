@@ -5,7 +5,7 @@
  *          Each test checks one bug from the bug list (Bug-XXX in its heading).
  *          It FAILS while the bug is still on the site, and adds a "Bug" note to the report.
  *          When the bug is fixed, the test passes.
- * Tests  : TC_027 to TC_051  (25 tests)
+ * Tests  : TC_034 to TC_058  (25 tests)
  * Pages  : pages/Login/LoginPage.ts, pages/Tasks/TaskPage.ts
  * Data   : test-data/Tasks/taskData.ts, test-data/users.ts
  * Login  : Starts already logged in (see tests/auth.setup.ts).
@@ -31,7 +31,7 @@ test.beforeEach(async ({ page }) => {
 
 // ---------- Bug-008: RECENT TASK COUNTS ----------
 
-test('TC_027 - Recent task counts are correct for the selected project', async ({ page }) => {
+test('TC_034 - Recent task counts are correct for the selected project', async ({ page }) => {
   const taskPage = new TaskPage(page);
 
   // 1. Open Overview and choose a project with only a few tasks
@@ -53,7 +53,7 @@ test('TC_027 - Recent task counts are correct for the selected project', async (
 
 // ---------- Bug-009: OPEN A DOC AND A BOOKMARK ----------
 
-test('TC_028 - Docs and Bookmarks open when clicked', async ({ page }) => {
+test('TC_035 - Docs and Bookmarks open when clicked', async ({ page }) => {
   const taskPage = new TaskPage(page);
 
   // 1. Click the first doc. Expected: the doc opens (we leave the Overview)
@@ -78,7 +78,7 @@ test('TC_028 - Docs and Bookmarks open when clicked', async ({ page }) => {
 
 // ---------- Bug-012: OPEN A FOLDER ----------
 
-test('TC_029 - Clicking a folder opens that folder', async ({ page }) => {
+test('TC_036 - Clicking a folder opens that folder', async ({ page }) => {
   const taskPage = new TaskPage(page);
 
   // 1. Click the first folder
@@ -97,7 +97,7 @@ test('TC_029 - Clicking a folder opens that folder', async ({ page }) => {
 
 // ---------- Bug-181: AUTO REFRESH ----------
 
-test('TC_030 - Auto Refresh updates the refreshed time', async ({ page }) => {
+test('TC_037 - Auto Refresh updates the refreshed time', async ({ page }) => {
   const taskPage = new TaskPage(page);
   await taskPage.openOverview();
   const refreshed = taskPage.refreshedText();
@@ -117,7 +117,7 @@ test('TC_030 - Auto Refresh updates the refreshed time', async ({ page }) => {
 
 // ---------- Bug-183: ADD CARD ----------
 
-test('TC_031 - Add card adds a card, not a task', async ({ page }) => {
+test('TC_038 - Add card adds a card, not a task', async ({ page }) => {
   const taskPage = new TaskPage(page);
 
   // 1. Click Add card
@@ -137,7 +137,7 @@ test('TC_031 - Add card adds a card, not a task', async ({ page }) => {
 
 // ---------- Bug-185, Bug-186, Bug-187: ADD DOC, ADD BOOKMARK, ADD NEW FOLDER ----------
 
-test('TC_032 - Add Doc opens a form to add a doc', async ({ page }) => {
+test('TC_039 - Add Doc opens a form to add a doc', async ({ page }) => {
   const taskPage = new TaskPage(page);
   await taskPage.openOverview();
 
@@ -147,7 +147,7 @@ test('TC_032 - Add Doc opens a form to add a doc', async ({ page }) => {
   expect(opened, 'Bug-185: Add Doc does nothing when clicked').toBe(true);
 });
 
-test('TC_033 - Add Bookmark opens a form to add a bookmark', async ({ page }) => {
+test('TC_040 - Add Bookmark opens a form to add a bookmark', async ({ page }) => {
   const taskPage = new TaskPage(page);
   await taskPage.openOverview();
 
@@ -157,7 +157,7 @@ test('TC_033 - Add Bookmark opens a form to add a bookmark', async ({ page }) =>
   expect(opened, 'Bug-186: Add Bookmark does nothing when clicked').toBe(true);
 });
 
-test('TC_034 - Add new Folder opens a form to add a folder', async ({ page }) => {
+test('TC_041 - Add new Folder opens a form to add a folder', async ({ page }) => {
   const taskPage = new TaskPage(page);
   await taskPage.openOverview();
 
@@ -169,7 +169,7 @@ test('TC_034 - Add new Folder opens a form to add a folder', async ({ page }) =>
 
 // ---------- Bug-188: PROJECT FILTER ON OVERVIEW ----------
 
-test('TC_035 - Choosing a project updates Recent, Docs, Bookmarks and Folders', async ({ page }) => {
+test('TC_042 - Choosing a project updates Recent, Docs, Bookmarks and Folders', async ({ page }) => {
   const taskPage = new TaskPage(page);
 
   // 1. Open Overview (all projects) and read the first item of each card
@@ -192,7 +192,7 @@ test('TC_035 - Choosing a project updates Recent, Docs, Bookmarks and Folders', 
 
 // ---------- Bug-190: SPRINT GROUPS WITHOUT PROJECT NAMES ----------
 
-test('TC_036 - Sprint groups from different projects can be told apart', async ({ page }) => {
+test('TC_043 - Sprint groups from different projects can be told apart', async ({ page }) => {
   const taskPage = new TaskPage(page);
 
   // 1. Open the Tasks list (all projects) and read the sprint group names
@@ -210,7 +210,7 @@ test('TC_036 - Sprint groups from different projects can be told apart', async (
 
 // ---------- Bug-195: ADD TASK KEEPS THE SELECTED PROJECT ----------
 
-test('TC_037 - Add Task keeps the project chosen at the top', async ({ page }) => {
+test('TC_044 - Add Task keeps the project chosen at the top', async ({ page }) => {
   const taskPage = new TaskPage(page);
 
   // 1. Choose a project at the top of the Tasks page
@@ -243,7 +243,7 @@ test('TC_037 - Add Task keeps the project chosen at the top', async ({ page }) =
 
 // ---------- Bug-201: CLOSE CLEARS THE CREATE TASK FORM ----------
 
-test('TC_038 - Closing the Create Task form clears what was typed', async ({ page }) => {
+test('TC_045 - Closing the Create Task form clears what was typed', async ({ page }) => {
   const taskPage = new TaskPage(page);
 
   // 1. Open Add Task, type a name, then close the form with X
@@ -268,11 +268,11 @@ test('TC_038 - Closing the Create Task form clears what was typed', async ({ pag
 });
 
 // ==================== Task Details ====================
-// (Bug-022 is TC_026 in task.spec.ts)
+// (Bug-022 is TC_033 in task.spec.ts)
 
 // ---------- Bug-020: NEW SUBTASK IS SHOWN AT ONCE ----------
 
-test('TC_039 - A new subtask is shown right after adding it', async ({ page }) => {
+test('TC_046 - A new subtask is shown right after adding it', async ({ page }) => {
   const taskPage = new TaskPage(page);
 
   // 1. Create a task and open its details
@@ -292,7 +292,7 @@ test('TC_039 - A new subtask is shown right after adding it', async ({ page }) =
 
 // ---------- Bug-023: TIMER STARTS ON IN PROGRESS ----------
 
-test('TC_040 - The timer starts by itself when the status is In Progress', async ({ page }) => {
+test('TC_047 - The timer starts by itself when the status is In Progress', async ({ page }) => {
   const taskPage = new TaskPage(page);
 
   // 1. Create a task, open it and change the status to In Progress
@@ -333,19 +333,19 @@ async function timerStillRunsAfter(page: Page, newStatus: string, label: string)
   return stillRunning;
 }
 
-test('TC_041 - The timer stops when the status is In Review', async ({ page }) => {
+test('TC_048 - The timer stops when the status is In Review', async ({ page }) => {
   const stillRunning = await timerStillRunsAfter(page, 'In Review', '024');
   if (stillRunning) reportBug('Bug-024: The timer keeps running after the status changes to In Review');
   expect(stillRunning, 'Bug-024: The timer keeps running after the status changes to In Review').toBe(false);
 });
 
-test('TC_042 - The timer stops when the status is Blocked', async ({ page }) => {
+test('TC_049 - The timer stops when the status is Blocked', async ({ page }) => {
   const stillRunning = await timerStillRunsAfter(page, 'Blocked', '025');
   if (stillRunning) reportBug('Bug-025: The timer keeps running after the status changes to Blocked');
   expect(stillRunning, 'Bug-025: The timer keeps running after the status changes to Blocked').toBe(false);
 });
 
-test('TC_043 - The timer stops when the status is Done', async ({ page }) => {
+test('TC_050 - The timer stops when the status is Done', async ({ page }) => {
   const stillRunning = await timerStillRunsAfter(page, 'Done', '026');
   if (stillRunning) reportBug('Bug-026: The timer keeps running after the status changes to Done');
   expect(stillRunning, 'Bug-026: The timer keeps running after the status changes to Done').toBe(false);
@@ -353,7 +353,7 @@ test('TC_043 - The timer stops when the status is Done', async ({ page }) => {
 
 // ---------- Bug-027: SHORT TIMER RUNS ARE NOT ROUNDED UP ----------
 
-test('TC_044 - Short timer runs are not rounded up to 1 minute each', async ({ page }) => {
+test('TC_051 - Short timer runs are not rounded up to 1 minute each', async ({ page }) => {
   const taskPage = new TaskPage(page);
 
   // 1. Create a task and open it
@@ -376,7 +376,7 @@ test('TC_044 - Short timer runs are not rounded up to 1 minute each', async ({ p
 
 // ---------- Bug-214: BACK FROM A TASK CREATED FROM A TEMPLATE ----------
 
-test('TC_045 - Back from a task created from a template goes to Templates', async ({ page }) => {
+test('TC_052 - Back from a task created from a template goes to Templates', async ({ page }) => {
   const taskPage = new TaskPage(page);
 
   // 1. Create a task from a template (its page opens)
@@ -396,7 +396,7 @@ test('TC_045 - Back from a task created from a template goes to Templates', asyn
 
 // ---------- Bug-227: BACK WHILE EDITING A TASK ----------
 
-test('TC_046 - Back while editing a task returns to the task', async ({ page }) => {
+test('TC_053 - Back while editing a task returns to the task', async ({ page }) => {
   const taskPage = new TaskPage(page);
 
   // 1. Create a task from a template (its page opens) and remember its address
@@ -427,7 +427,7 @@ async function openTasksAsMember(browser: Browser, projectCode: string) {
   return { member, memberTasks };
 }
 
-test('TC_047 - Member cannot assign tasks or change task dates', async ({ page, browser }) => {
+test('TC_054 - Member cannot assign tasks or change task dates', async ({ page, browser }) => {
   const taskPage = new TaskPage(page);
   const taskName = detailTask('266');
 
@@ -451,7 +451,7 @@ test('TC_047 - Member cannot assign tasks or change task dates', async ({ page, 
   expect.soft(canChangeDates, 'Bug-266: A member can change task dates').toBe(false);
 });
 
-test('TC_048 - Member cannot change the status of a task assigned to someone else', async ({ page, browser }) => {
+test('TC_055 - Member cannot change the status of a task assigned to someone else', async ({ page, browser }) => {
   const taskPage = new TaskPage(page);
   const taskName = detailTask('267');
 
@@ -478,7 +478,7 @@ test('TC_048 - Member cannot change the status of a task assigned to someone els
 
 // ---------- Bug-236: BOARD GROUP BY PRIORITY ----------
 
-test('TC_049 - Board can be grouped by Priority', async ({ page }) => {
+test('TC_056 - Board can be grouped by Priority', async ({ page }) => {
   const taskPage = new TaskPage(page);
 
   // 1. Open the Board and choose Group by Priority
@@ -499,7 +499,7 @@ test('TC_049 - Board can be grouped by Priority', async ({ page }) => {
 
 // ---------- Bug-237: EXPANDED SUBTASKS ON THE BOARD ----------
 
-test('TC_050 - Expanded subtasks are shown under their parent task on the Board', async ({ page }) => {
+test('TC_057 - Expanded subtasks are shown under their parent task on the Board', async ({ page }) => {
   const taskPage = new TaskPage(page);
   const parentName = detailTask('237');
 
@@ -528,7 +528,7 @@ test('TC_050 - Expanded subtasks are shown under their parent task on the Board'
 
 // ---------- Bug-255: CALENDAR "N OVERDUE" ----------
 
-test('TC_051 - Clicking "Overdue" shows the overdue tasks', async ({ page }) => {
+test('TC_058 - Clicking "Overdue" shows the overdue tasks', async ({ page }) => {
   const taskPage = new TaskPage(page);
 
   // 1. Open the Calendar and its right-side panel

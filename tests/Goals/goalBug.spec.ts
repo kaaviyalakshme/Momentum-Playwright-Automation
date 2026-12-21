@@ -5,7 +5,7 @@
  *          Each test checks one bug from the bug list (Bug-XXX in its heading).
  *          It FAILS while the bug is still on the site, and adds a "Bug" note to the report.
  *          When the bug is fixed, the test passes.
- * Tests  : TC_054 to TC_058  (5 tests)
+ * Tests  : TC_028 to TC_032  (5 tests)
  * Pages  : pages/Goals/GoalPage.ts, pages/Tasks/TaskPage.ts
  * Data   : test-data/Goals/goalData.ts
  * Login  : Starts already logged in (see tests/auth.setup.ts).
@@ -28,7 +28,7 @@ test.beforeEach(async ({ page }) => {
 
 // ---------- Bug-295: CYCLE FILTER ----------
 
-test('TC_054 - Cycle filter shows only the objectives of that cycle', async ({ page }) => {
+test('TC_028 - Cycle filter shows only the objectives of that cycle', async ({ page }) => {
   const goalPage = new GoalPage(page);
 
   // 1. Open Goals and choose a cycle
@@ -50,7 +50,7 @@ test('TC_054 - Cycle filter shows only the objectives of that cycle', async ({ p
 
 // ---------- Bug-299: CARDS MATCH THE CHOSEN STATUS ----------
 
-test('TC_055 - Summary cards match the objectives of the chosen status chip', async ({ page }) => {
+test('TC_029 - Summary cards match the objectives of the chosen status chip', async ({ page }) => {
   const goalPage = new GoalPage(page);
 
   // 1. Open Goals and click "Needs Attention"
@@ -72,7 +72,7 @@ test('TC_055 - Summary cards match the objectives of the chosen status chip', as
 
 // ---------- Bug-300: KEY RESULT AT 0 CANNOT BE COMPLETED ----------
 
-test('TC_056 - A key result at 0 of its target cannot be marked completed', async ({ page }) => {
+test('TC_030 - A key result at 0 of its target cannot be marked completed', async ({ page }) => {
   const taskPage = new TaskPage(page);
   const goalPage = new GoalPage(page);
   const objective = bugObjective('300');
@@ -95,7 +95,7 @@ test('TC_056 - A key result at 0 of its target cannot be marked completed', asyn
 
 // ---------- Bug-305: HEALTH CARD AND AT RISK CHIP ----------
 
-test('TC_057 - Health card "at risk" count matches the At Risk filter', async ({ page }) => {
+test('TC_031 - Health card "at risk" count matches the At Risk filter', async ({ page }) => {
   const goalPage = new GoalPage(page);
 
   // 1. Open Goals (all objectives)
@@ -115,7 +115,7 @@ test('TC_057 - Health card "at risk" count matches the At Risk filter', async ({
 
 // ---------- Bug-307: ROLLUP PROGRESS USES THE REAL VALUES ----------
 
-test('TC_058 - Rollup progress is based on the key result values', async ({ page }) => {
+test('TC_032 - Rollup progress is based on the key result values', async ({ page }) => {
   const taskPage = new TaskPage(page);
   const goalPage = new GoalPage(page);
   const objective = bugObjective('307');

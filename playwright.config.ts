@@ -6,9 +6,9 @@ import { defineConfig, devices } from '@playwright/test';
 const order = [
   'Dashboard',
   'Project',
-  'Tasks',
   'Portfolio',
   'Goals',
+  'Tasks',
   'PlanGantt',
   'Docs',
   'Whiteboards',
